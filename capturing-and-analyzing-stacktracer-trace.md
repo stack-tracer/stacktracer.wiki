@@ -1,4 +1,16 @@
-Capturing the stacktrace 
+Downloading stacktracer
+
+| Version| | 
+| ------------- |:-------------:| 
+| standalone servers      | [download](https://github.com/stack-tracer/stacktracer/releases/download/v1.0/StackTracer.zip) | 
+| Hosted environment(like waws)    | [download](https://github.com/stack-tracer/stacktracer/releases/download/v1.0/StackTracer_Azure.zip)| 
+
+Once downloaded, make sure you uncheck the block stream from the properties.
+
+![unblock stacktracer](http://debugging.io/unblock.png)
+
+
+####Capturing the stacktrace 
 
 E.g. w3wp.exe Process
  
