@@ -1,6 +1,6 @@
 Capturing the stacktrace 
 
-E.g. W3Wp Process
+E.g. w3wp.exe Process
  
 •	If only one w3wp.exe is running, you can run the command 
 
@@ -12,7 +12,7 @@ This  will capture 10(default value  is 10)  stack samples where each sample is 
 
 Get the Process Id of the W3WP Process from Task Manager. 
  
- 
+![w3wp.exe taskmanager PID](http://debugging.io/stacktracer%20taskmanagerview.png)
  
 Run the command :
 
@@ -20,7 +20,7 @@ To collect 10 samples of StackTrace with interval of 500 ms with a delay to star
 
               D:\StackTracer_OnPremise\x64>Stacktracer 11564  /d 1  /s 10 /I 500
  
- 
+ ![stacktracer command line view](http://debugging.io/stacktracer_command_%20line_view.jpg)
 
 
 
@@ -28,7 +28,7 @@ To collect 10 samples of StackTrace with interval of 500 ms with a delay to star
 
            Here is the sample of the stackTrace Report generated as "635509490593526748.xml"
  
- 
+![stacktrace view in IE](http://debugging.io/stacktracer%20ie.jpg)
  
 
 
