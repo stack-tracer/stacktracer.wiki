@@ -8,8 +8,8 @@ StackTracer is a console application for capturing [stacktrace](http://en.wikipe
 
 ## Versions
 
-* [On premise environments](https://github.com/stack-tracer/stacktracer/releases/download/v1.0/StackTracer.zip)
-*  [for running in hosted environments like windows azure websites](https://github.com/stack-tracer/stacktracer/releases/download/v1.0/StackTracer_Azure.zip)
+* For standalone server (https://github.com/stack-tracer/stacktracer/releases/download/v1.0/StackTracer.zip)
+* For running in hosted environments like windows azure websites(https://github.com/stack-tracer/stacktracer/releases/download/v1.0/StackTracer_Azure.zip)
 
 Each version comes with specific exe for 32 bit and 64 bit. Make sure the bitness of stacktracer and target process match.
 
