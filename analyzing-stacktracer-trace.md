@@ -8,30 +8,31 @@ Essentially a stack trace is a list of methods / functions that a thread / the p
 The top most line in a stack trace is the method / function that the thread / program is "currently in" (i.e. currently executing), the next line is the method / function that is calling the method given in the line above, etc...
 
 So for example, if I have the following code (in C#):
-`
-void Main()
-{
-    MethodcallDB();
-}
 
-void MethodCallDB()
-{
-    AnotherMethod()
-}
+`void Main()`
+`{`
+    `MethodcallDB();`
+`}`
 
-void AnotherMethod()
-{
-    MethodExecuteStoreProcedure1();
-    MethodExecuteStoreProcedure2();
-    MethodExecuteStoreProcedure3();
-}
-`
+`void MethodCallDB()`
+`{`
+    `AnotherMethod()`
+`}`
+
+`void AnotherMethod()`
+`{`
+    `MethodExecuteStoreProcedure1();`
+    `MethodExecuteStoreProcedure2();`
+    `MethodExecuteStoreProcedure3();`
+`}`
+
 following will be stack trace(or part of):
-MethodExecuteStoreProcedure1()
-AnotherMethod()
-MethodcallDB()
-Main()
-<some other system method might come here>
+
+`MethodExecuteStoreProcedure1()`
+`AnotherMethod()`
+`MethodcallDB()`
+`Main()`
+`<some other system method might come here>`
 
 ##Finding the method which is taking time
 
