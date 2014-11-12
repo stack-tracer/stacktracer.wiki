@@ -43,27 +43,13 @@ E.g.
 when we are executing Main() we see that it is taking 5 seconds in total,if we take stacktrace a fixed intervals(every 1 second) ,we can see 
 
 
-| 1st second| 2nd second| 3rd second|4th Second|5th Second
+| 1st second| 2nd second| 3rd second|4th Second|5th Second|
 | ------------- |:-------------:| | ------------- |:-------------:| | ------------- |
-|`MethodExecuteStoreProcedure1()`  
-`AnotherMethod()`  
-`MethodcallDB()`  
-`Main()`  
-| `MethodExecuteStoreProcedure2()`  
-`AnotherMethod()`  
-`MethodcallDB()`  
-`Main()`  
-|`MethodExecuteStoreProcedure2()`  
-`AnotherMethod()`  
-`MethodcallDB()`  
-`Main()`  
-|
-`MethodExecuteStoreProcedure2()`   
-`AnotherMethod()`   
-`MethodcallDB()`  
-`Main()`   
-|
-
+|a|s|s|S|s|
 From the above stack sequence we can see that MethodExecuteStoreProcedure2 was executing for 2,3,4,5 th second and that is taking the time.Now we can concentrate more on the MethodExecuteStoreProcedure2 and what is is doing.
 
 ##Using timeline view of stacktracer trace.
+
+when you opne the XMl file using IE or Firefox(looks like chrome does not render locally opened xml/xslt to html+javascript files), you will see 
+
+![stacktrace view in IE](http://debugging.io/stacktracer%20ie.jpg)
