@@ -5,7 +5,7 @@
 ####Usage
 
 
-**StackTracer : ProcessName|PID [options]**
+**StackTracer ProcessName|PID [options]**
 
 
 `ProcessName|PID  : You can give .NET process name or Process ID `
