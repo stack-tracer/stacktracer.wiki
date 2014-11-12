@@ -10,28 +10,43 @@ The top most line in a stack trace is the method / function that the thread / pr
 So for example, if I have the following code (in C#):
 
 `void Main()`
+
 `{`
+
     `MethodcallDB();`
+
 `}`
 
 `void MethodCallDB()`
+
 `{`
+
     `AnotherMethod()`
+
 `}`
 
 `void AnotherMethod()`
+
 `{`
+
     `MethodExecuteStoreProcedure1();`
+
     `MethodExecuteStoreProcedure2();`
+
     `MethodExecuteStoreProcedure3();`
+
 `}`
 
 following will be stack trace(or part of):
 
 `MethodExecuteStoreProcedure1()`
+
 `AnotherMethod()`
+
 `MethodcallDB()`
+
 `Main()`
+
 `<some other system method might come here>`
 
 ##Finding the method which is taking time
