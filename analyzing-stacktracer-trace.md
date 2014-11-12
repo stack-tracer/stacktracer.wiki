@@ -1,6 +1,6 @@
 If you know what is stacktrace and have used other debugging tools like windbg,please skip to section  **using timeline view**
 
-##What is stacktrace
+####What is stacktrace
 Before looking at the stacktracer trace,please make sure you have understood the basics of [stack trace](http://en.wikipedia.org/wiki/Stack_trace) or stack backtrace 
 
 > Essentially a stack trace is a list of methods / functions that a thread / the program is in at a given time.
@@ -34,13 +34,13 @@ when the above code is executing, following will be stack trace:
 `Main()`  
 `<some other system method might come here>`  
 
-##Finding the method which is taking time
+####Finding the method which is taking time
 
 When we are executing Main() we see that it is taking 5 seconds in total:
 
 if we take stacktrace a fixed intervals(every 1 second) ,we will have to check if the top of the stack is stuck on a particular method.If not top then look at the one below. Like this we have to find the most common function which is executing 
 
-##Using timeline view 
+####Using timeline view 
 
 when you open the xml file using IE or Firefox ,you will see 
 
