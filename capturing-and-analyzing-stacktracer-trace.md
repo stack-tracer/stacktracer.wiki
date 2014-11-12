@@ -43,5 +43,5 @@ To collect 10 samples of StackTrace with interval of 500 ms with a delay to star
 ![stacktrace view in IE](http://debugging.io/stacktracer%20ie.jpg)
  
 
-
+For w to analyze the trace, Please check [this](https://github.com/stack-tracer/stacktracer/wiki/analyzing-stacktracer-trace)
 
