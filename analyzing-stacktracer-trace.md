@@ -42,6 +42,28 @@ if we take stacktrace a fixed intervals(every 1 second) ,we will have to check i
 
 ##Using timeline view of stacktracer trace.
 
-when you opne the XMl file using IE or Firefox(looks like chrome does not render locally opened xml/xslt to html+javascript files), you will see 
+when you open the XMl file using IE or Firefox(looks like chrome does not render locally opened xml/xslt to html+javascript files), you will see 
 
 ![stacktrace view in IE](http://debugging.io/stacktracer%20ie.jpg)
+
+You may get one more prompt to run scripts in IE,allow this.
+
+Please make sure you "allow blocked content" in IE 
+
+![allow blocked content in IE](http://debugging.io/allowblocked.png)
+
+Once opened, you will get stacks from all the .net threads running in the process.
+
+To analyze hang,you should know some base functions where you can look for in your applications.
+
+For e.g. if you have an aspx page in your application called Featuredproducts.aspx,you may find a compiler generated method like ASP.featuredproducts_aspx.ProcessRequest as shown below
+
+![ASP.featuredproducts_aspx.ProcessRequest](http://debugging.io/getfeaturedproductsaspx.png)
+
+once you find a method,it is vey easy
+
+click on the filter icon to get only the threads with matching OS Thread ID from all the samples
+
+![stacktracer filter](http://debugging.io/filter icon.png)
+
+Hoila!!! You just found the root cause of you slow performing app(or at least a clue :) )
