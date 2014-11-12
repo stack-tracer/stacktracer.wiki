@@ -52,7 +52,7 @@ Please make sure you "allow blocked content" in IE
 
 ![allow blocked content in IE](http://debugging.io/allowblocked.png)
 
-> Once opened, you will get stacks from all the .net threads running in the process. To analyze hang, you should know some base functions where you can look for in your applications.
+> Once opened, you will get stacks from all the .net threads running in the process. To analyze hang, you should know some base functions where you can start looking
 
 For e.g. if you have an aspx page in your application called Featuredproducts.aspx,you may find a compiler generated method like ASP.featuredproducts_aspx.ProcessRequest as shown below
 
