@@ -1,4 +1,10 @@
-StackTracer is a console application for capturing [stacktrace](http://en.wikipedia.org/wiki/Stack_trace) from any .net process at fixed intervals.Stacktracer helps you to bring stacktrace of all .net threads running in your application to an easily viewable timeline format using xml and xslt.More details can be found [here](https://github.com/stack-tracer/stacktracer/wiki/capturing-and-analyzing-stacktracer-trace)
+StackTracer is a console application for capturing [stacktrace](http://en.wikipedia.org/wiki/Stack_trace) from any .net process at fixed intervals.Stacktracer helps you to bring stacktrace of all .net threads running in your application to an easily viewable timeline format using xml and xslt.
+
+### More details -How to
+
+[use](https://github.com/stack-tracer/stacktracer/wiki/How-to-use-stacktracer)
+[capture](https://github.com/stack-tracer/stacktracer/wiki/capturing-and-analyzing-stacktracer-trace)
+[analyze](https://github.com/stack-tracer/stacktracer/wiki/analyzing-stacktracer-trace)
 
 
 ## Supported runtimes
