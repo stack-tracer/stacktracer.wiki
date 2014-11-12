@@ -26,7 +26,7 @@ So for example, if I have the following code (in C#):
     `MethodExecuteStoreProcedure3();`  
 `}`  
 
-following will be stack trace(or part of):
+when the above code is executing, following will be stack trace:
 
 `MethodExecuteStoreProcedure1()`  
 `AnotherMethod()`  
@@ -36,17 +36,9 @@ following will be stack trace(or part of):
 
 ##Finding the method which is taking time
 
-What we will have to see is **At different timeframe if same method is executing or moving to another method on top of the stack**
+When we are executing Main() we see that it is taking 5 seconds in total
 
-E.g.
-
-when we are executing Main() we see that it is taking 5 seconds in total,if we take stacktrace a fixed intervals(every 1 second) ,we can see 
-
-
-| 1st second| 2nd second| 3rd second|4th Second|5th Second|
-| ------------- |:-------------:| | ------------- |:-------------:| | ------------- |
-|a|s|s|S|s|
-From the above stack sequence we can see that MethodExecuteStoreProcedure2 was executing for 2,3,4,5 th second and that is taking the time.Now we can concentrate more on the MethodExecuteStoreProcedure2 and what is is doing.
+if we take stacktrace a fixed intervals(every 1 second) ,we will have to check if the top of the stack is stuck on a particular method.If not top then look at the one below. Like this we have to find the most common function which is executing 
 
 ##Using timeline view of stacktracer trace.
 
