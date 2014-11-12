@@ -1,3 +1,6 @@
+
+If you have already captured a stacktracer xml trace,please check out on how to analyze [here](https://github.com/stack-tracer/stacktracer/wiki/analyzing-stacktracer-trace)
+
 ###Downloads
 
 | Version| | 
