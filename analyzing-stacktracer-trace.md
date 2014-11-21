@@ -1,4 +1,4 @@
-If you know what is stacktrace and have used other debugging tools like windbg,please skip to section  **using timeline view**
+If you know what is stacktrace and have used other debugging tools like windbg,please skip to section  [using timeline view](https://github.com/stack-tracer/stacktracer/wiki/analyzing-stacktracer-trace#using-timeline-view)
 
 ####What is stacktrace
 Before looking at the stacktracer trace,please make sure you have understood the basics of [stack trace](http://en.wikipedia.org/wiki/Stack_trace) or stack backtrace 
