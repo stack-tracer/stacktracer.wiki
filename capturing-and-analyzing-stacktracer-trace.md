@@ -6,7 +6,7 @@ If you have already captured a stacktracer xml trace,please check out on how to 
 | Version| | 
 | ------------- |:-------------:| 
 | standalone servers      | [download](https://github.com/stack-tracer/stacktracer/releases/download/v1.0/StackTracer.zip) | 
-| Hosted environment(like waws)    | [download](https://github.com/stack-tracer/stacktracer/releases/download/v1.0/StackTracer_Azure.zip)| 
+| Hosted environment(like waws)    | [download](https://github.com/stack-tracer/stacktracer/releases/download/v1.0/StackTracer_For_Azure_Websites.zip)| 
 
 Once downloaded, make sure you uncheck the block stream from the properties.
 
